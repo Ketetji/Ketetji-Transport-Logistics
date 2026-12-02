@@ -37,3 +37,15 @@ GitHub (n.d.) *GitHub Documentation*. Available at: https://docs.github.com/
 ---
 
 **Note:** The organisation, its services and proposed service areas are fictional and were created for this academic website development project.
+
+## 4. HTML, CSS and Responsive Design Resources
+
+MDN Web Docs (n.d.) *CSS: Cascading Style Sheets*. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS
+
+MDN Web Docs (n.d.) *CSS media queries*. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries
+
+MDN Web Docs (n.d.) *Responsive images*. Available at: https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images
+
+MDN Web Docs (n.d.) *CSS Flexible Box Layout*. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout
+
+MDN Web Docs (n.d.) *CSS Grid Layout*. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
