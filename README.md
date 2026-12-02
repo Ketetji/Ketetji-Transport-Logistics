@@ -143,3 +143,55 @@ Potential improvements include:
 ## 12. References
 
 Research sources, image credits and other materials used during development are documented in the project's reference documentation.
+
+
+## 13. Corrections and Improvements Following Part 1 Feedback
+
+The project was reviewed and improved in response to the feedback received for Part 1. The following changes were made to strengthen the planning, organisation, content and implementation of the website.
+
+### 13.1 Project Planning and Proposal Improvements
+- Developed two separate project proposals for different fictional organisations, as required.
+- Expanded the selected organisation's overview, mission, vision and target audience.
+- Added clearer website objectives, proposed features, technical requirements, development milestones and estimated costs.
+- Selected Ketetji Transport & Logistics as the organisation for the website development project.
+
+### 13.2 Content Research and Development
+- Expanded the research relating to the transport and logistics industry.
+- Identified the information required for each website page.
+- Improved the descriptions of the organisation's services and its intended audience.
+- Collected and documented relevant images and their sources.
+- Prepared an image source register to support responsible use of visual resources.
+
+### 13.3 Website Planning and Organisation
+- Created a visual sitemap showing the hierarchy and relationship between the five main website pages.
+- Established a structured project folder containing separate CSS, JavaScript and image directories.
+- Used descriptive filenames to make website resources easier to identify and maintain.
+
+### 13.4 Website Structure and Content
+- Developed five separate HTML pages: Home, About Us, Services, Inquiry and Contact Us.
+- Added consistent navigation links between the pages.
+- Improved page content using semantic HTML elements and organised headings.
+- Added relevant images with descriptive alternative text.
+
+### 13.5 Website Functionality and Documentation
+- Implemented client-side validation for the inquiry and contact forms.
+- Added embedded Google Maps for the proposed Johannesburg CBD and Sandton service areas.
+- Introduced an interactive image gallery with a lightbox feature.
+- Improved project documentation through the README, CHANGELOG and REFERENCES files.
+- Established a dedicated private GitHub repository for the project and uploaded the website files.
+
+
+## Part 2: CSS Styling and Responsive Design
+
+### Responsive Design Testing Evidence
+
+The website was tested using Microsoft Edge Developer Tools at three different screen widths to check its responsiveness across desktop, tablet and mobile devices.
+
+The following screenshots demonstrate the website's responsive layout:
+
+- **Desktop (1366px):** `screenshots/desktop-view.png`
+- **Tablet (768px):** `screenshots/tablet-view.png`
+- **Mobile (390px):** `screenshots/mobile-view.png`
+
+The tests confirmed that the website layout, navigation and images adapt to different screen sizes.
+

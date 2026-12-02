@@ -36,11 +36,22 @@
 
     <!-- Main homepage content -->
     <main>
+
+        <!-- Homepage introduction -->
         <section>
             <h2>Moving Your Goods, Connecting Your Business</h2>
 
-            <img src="images/cargo-truck-highway.jpg"
-                 alt="Cargo truck transporting goods along a highway">
+            <img
+    src="images/cargo-truck-highway.jpg"
+    srcset="
+        images/cargo-truck-highway-480.jpg 468w,
+        images/cargo-truck-highway-960.jpg 966w,
+        images/cargo-truck-highway.jpg 2929w
+    "
+    sizes="(max-width: 480px) 90vw,
+           (max-width: 768px) 85vw,
+           80vw"
+    alt="Cargo truck transporting goods along a highway">
 
             <p>
                 Welcome to Ketetji Transport & Logistics, a Johannesburg-based
@@ -84,53 +95,61 @@
 
         <!-- Call to action -->
         <section>
-
-<!-- Transport and logistics photo gallery -->
-<section class="gallery-section">
-    <h2>Our Transport and Logistics Gallery</h2>
-
-    <p>
-        Explore images representing our proposed transportation,
-        parcel delivery and logistics services.
-    </p>
-
-    <div class="gallery-grid">
-
-        <img src="images/cargo-truck-highway.jpg"
-             alt="Cargo truck transporting goods along a highway"
-             class="gallery-image"
-             tabindex="0">
-
-        <img src="images/parcel-delivery-courier.jpg"
-             alt="Courier delivering parcels to a customer"
-             class="gallery-image"
-             tabindex="0">
-
-        <img src="images/warehouse-logistics-worker.jpg"
-             alt="Warehouse worker moving goods using a pallet jack"
-             class="gallery-image"
-             tabindex="0">
-
-        <img src="images/commercial-truck-fleet.jpg"
-             alt="Commercial delivery trucks parked together in a fleet"
-             class="gallery-image"
-             tabindex="0">
-
-    </div>
-</section>
-
-<!-- Image lightbox -->
-<dialog id="image-lightbox" aria-label="Enlarged gallery image">
-    <button type="button" id="close-lightbox"
-            aria-label="Close enlarged image">Close</button>
-
-    <img id="lightbox-image" src="" alt="">
-</dialog>
-
             <h2>Need a Reliable Transport Solution?</h2>
             <p>Get in touch with us to discuss your transport requirements.</p>
             <a href="contact.html">Contact Our Team</a>
         </section>
+
+        <!-- Transport and logistics photo gallery -->
+        <section class="gallery-section">
+            <h2>Our Transport and Logistics Gallery</h2>
+
+            <p>
+                Explore images representing our proposed transportation,
+                parcel delivery and logistics services.
+            </p>
+
+            <div class="gallery-grid">
+
+                <img
+                    src="images/cargo-truck-highway.jpg"
+                    alt="Cargo truck transporting goods along a highway"
+                    class="gallery-image"
+                    tabindex="0">
+
+                <img
+                    src="images/parcel-delivery-courier.jpg"
+                    alt="Courier delivering parcels to a customer"
+                    class="gallery-image"
+                    tabindex="0">
+
+                <img
+                    src="images/warehouse-logistics-worker.jpg"
+                    alt="Warehouse worker moving goods using a pallet jack"
+                    class="gallery-image"
+                    tabindex="0">
+
+                <img
+                    src="images/commercial-truck-fleet.jpg"
+                    alt="Commercial delivery trucks parked together in a fleet"
+                    class="gallery-image"
+                    tabindex="0">
+
+            </div>
+        </section>
+
+        <!-- Image lightbox -->
+        <dialog id="image-lightbox" aria-label="Enlarged gallery image">
+            <button
+                type="button"
+                id="close-lightbox"
+                aria-label="Close enlarged image">
+                Close
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+        </dialog>
+
     </main>
 
     <!-- Website footer -->
