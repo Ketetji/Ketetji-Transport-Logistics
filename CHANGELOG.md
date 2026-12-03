@@ -1,50 +1,87 @@
+
 # Changelog
 
 All notable changes made to the Ketetji Transport & Logistics website are documented in this file.
 
+## Part 1 – Initial Website Development
 
 ### Added
 - Created the initial website project structure.
 - Developed five HTML pages: Home, About Us, Services, Inquiry and Contact Us.
 - Added navigation links connecting all website pages.
-- Created a responsive CSS stylesheet.
-- Added four researched transport and logistics images.
-- Added descriptive image alternative text.
+- Created an external CSS stylesheet (`css/style.css`).
+- Added transport and logistics images with descriptive alternative text.
 - Implemented client-side form validation using JavaScript.
 - Added customer inquiry and contact forms.
 - Embedded Google Maps for the proposed Johannesburg CBD and Sandton service areas.
 - Added SEO titles, meta descriptions and keyword metadata.
 - Created an interactive image gallery with a lightbox feature.
-- Added project documentation in README.md.
+- Added project documentation in `README.md`.
 
 ### Improved
 - Corrected image paths to ensure images display properly.
-- Improved page styling and responsive layouts.
-- Corrected form structure and JavaScript integration.
-- Tested navigation, form validation and gallery functionality.
+- Improved page styling and website layouts.
+- Improved form structure and JavaScript integration.
+- Organised website content using semantic HTML elements and descriptive headings.
 
 ### Documentation
-- Added project overview, objectives, target audience and website features.
+- Added the project overview, objectives, target audience and website features.
 - Documented the website pages, technologies and folder structure.
 - Recorded the project development timeline and GitHub repository information.
 
-### Part 2 – CSS Styling and Responsive Design
+## Part 2 – CSS Styling, Responsive Design and Accessibility
 
-#### Added
-- Created and linked an external CSS stylesheet (`css/style.css`) across all five HTML pages.
-- Applied a CSS reset using universal selectors to improve consistency across browsers.
-- Added a consistent colour palette, typography hierarchy, spacing and visual styling.
-- Used CSS Flexbox and Grid to organise website content and gallery images.
-- Added hover, focus and active effects to improve user interaction.
-- Implemented responsive breakpoints for desktop, tablet and mobile screen sizes.
-- Used relative units such as rem and em, together with percentage-based widths.
-- Added responsive image loading using srcset and sizes attributes to the homepage hero image.
-- Created resized truck image versions for different screen resolutions.
-- Added desktop, tablet and mobile testing screenshots to the screenshots folder.
+### Added
+- Implemented a CSS reset using universal selectors to improve consistency across browsers.
+- Introduced a consistent colour palette using CSS custom properties.
+- Established a typography hierarchy for headings and paragraph text.
+- Used CSS Flexbox to organise and align the website navigation.
+- Used CSS Grid to organise the image gallery and service content layout.
+- Added hover, focus and active interaction effects to navigation links, buttons and gallery images.
+- Implemented responsive media queries for desktop, tablet and mobile screen sizes.
+- Used relative units such as `rem` and percentage-based widths to improve layout flexibility.
+- Added responsive image sizing using the HTML `<picture>` element, `srcset` and `sizes` attributes.
+- Created different resolutions of the homepage truck image for responsive image loading.
+- Added visible keyboard focus indicators to improve accessibility.
+- Implemented reduced-motion support for users who prefer less animation.
+- Improved the image lightbox styling and mobile presentation.
 
-#### Improved
-- Adjusted navigation, typography, spacing and content layouts for smaller screens.
-- Improved image loading by providing different image resolutions.
-- Tested the website at 1366px, 768px and 390px using Microsoft Edge Developer Tools.
-- Verified that the responsive layout and hero image display correctly across the tested screen sizes.
-- Updated README.md with Part 2 development details and responsive testing evidence.
+### Improved
+- Adjusted navigation spacing and layout for smaller screens.
+- Improved gallery presentation on mobile devices.
+- Adjusted heading sizes, section spacing and button presentation for smaller screens.
+- Improved form field focus visibility.
+- Refined the lightbox dimensions and image presentation.
+- Improved the responsiveness of embedded Google Maps.
+- Improved semantic page structure and accessibility attributes.
+- Updated the JavaScript gallery functionality to support keyboard interaction and restore focus after closing the lightbox.
+- Improved form feedback messages and ensured demonstration forms do not transmit or store submitted information.
+
+### Testing and Verification
+- Tested the website at a desktop screen size.
+- Tested the tablet layout at 768px using Microsoft Edge Developer Tools.
+- Tested the mobile layout at 390px using Microsoft Edge Developer Tools.
+- Checked navigation links, button interactions and gallery functionality.
+- Verified that the lightbox opens and closes correctly.
+- Checked form field focus indicators.
+- Checked the website for visible horizontal scrolling and overlapping content at the tested screen sizes.
+
+### Documentation
+- Updated `README.md` with Part 2 development information and responsive testing evidence.
+- Included desktop, tablet and mobile screenshots in the `screenshots` folder.
+- Updated `REFERENCES.md` with relevant project and technical resources.
+- Updated the project folder structure documentation.
+
+## Final Project Preparation
+
+### Improved
+- Reviewed and updated the five HTML pages for consistency.
+- Reviewed the external CSS stylesheet and JavaScript functionality.
+- Improved navigation accessibility and page-specific navigation indicators.
+- Updated project documentation to reflect the website structure and development work.
+
+### Version Control
+- Used Git to track project changes.
+- Used descriptive commit messages to document development updates.
+- Maintained the project source code in the GitHub repository.
+

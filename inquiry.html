@@ -9,6 +9,8 @@
 
     <meta name="keywords" content="transport services Johannesburg, delivery services, parcel delivery, long-distance transportation, business logistics">
 
+    <meta name="author" content="Ketetji Transport & Logistics">
+
     <title>Make an Inquiry | Ketetji Transport & Logistics</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -26,7 +28,7 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
-                <li><a href="inquiry.html">Make an Inquiry</a></li>
+                <li><a href="inquiry.html" aria-current="page">Make an Inquiry</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
             </ul>
         </nav>
@@ -34,11 +36,15 @@
 
     <!-- Main inquiry content -->
     <main>
-        <section>
-            <h2>Make a Service Inquiry</h2>
 
-            <img src="images/parcel-delivery-courier.jpg"
-                 alt="Courier delivering parcels to a customer">
+        <section aria-labelledby="inquiry-heading">
+            <h2 id="inquiry-heading">Make a Service Inquiry</h2>
+
+            <img
+                src="images/parcel-delivery-courier.jpg"
+                alt="Courier delivering parcels to a customer"
+                loading="lazy"
+                decoding="async">
 
             <p>
                 Tell us what you need transported or delivered.
@@ -48,27 +54,48 @@
         </section>
 
         <!-- Customer inquiry form -->
-        <section>
-            <h2>Inquiry Form</h2>
+        <section aria-labelledby="form-heading">
+            <h2 id="form-heading">Inquiry Form</h2>
+
+            <p>
+                Please complete all required fields. This is a demonstration
+                form for the website project; information entered is not
+                transmitted or stored.
+            </p>
 
             <form action="#" method="post" class="demo-form">
 
                 <div>
                     <label for="full-name">Full Name:</label>
-                    <input type="text" id="full-name"
-                           name="full-name" required>
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="full-name"
+                        autocomplete="name"
+                        placeholder="Enter your full name"
+                        required>
                 </div>
 
                 <div>
                     <label for="email">Email Address:</label>
-                    <input type="email" id="email"
-                           name="email" required>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        placeholder="Enter your email address"
+                        required>
                 </div>
 
                 <div>
                     <label for="phone">Contact Number:</label>
-                    <input type="tel" id="phone"
-                           name="phone" required>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        autocomplete="tel"
+                        placeholder="Enter your contact number"
+                        required>
                 </div>
 
                 <div>
@@ -85,29 +112,44 @@
 
                 <div>
                     <label for="collection">Collection Location:</label>
-                    <input type="text" id="collection"
-                           name="collection" required>
+                    <input
+                        type="text"
+                        id="collection"
+                        name="collection"
+                        placeholder="Enter collection location"
+                        required>
                 </div>
 
                 <div>
                     <label for="destination">Delivery Destination:</label>
-                    <input type="text" id="destination"
-                           name="destination" required>
+                    <input
+                        type="text"
+                        id="destination"
+                        name="destination"
+                        placeholder="Enter delivery destination"
+                        required>
                 </div>
 
                 <div>
                     <label for="message">Describe Your Requirements:</label>
-                    <textarea id="message" name="message"
-                              rows="5" required></textarea>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Provide details about your transport requirements"
+                        required></textarea>
                 </div>
 
-                <p class="form-feedback"
-                   role="status" aria-live="polite"></p>
+                <p
+                    class="form-feedback"
+                    role="status"
+                    aria-live="polite"></p>
 
                 <button type="submit">Submit Inquiry</button>
 
             </form>
         </section>
+
     </main>
 
     <!-- Website footer -->

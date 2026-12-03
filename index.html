@@ -25,7 +25,7 @@
 
         <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="inquiry.html">Make an Inquiry</a></li>
@@ -38,20 +38,35 @@
     <main>
 
         <!-- Homepage introduction -->
-        <section>
-            <h2>Moving Your Goods, Connecting Your Business</h2>
+        <section aria-labelledby="home-heading">
+            <h2 id="home-heading">Moving Your Goods, Connecting Your Business</h2>
 
-            <img
-    src="images/cargo-truck-highway.jpg"
-    srcset="
-        images/cargo-truck-highway-480.jpg 468w,
-        images/cargo-truck-highway-960.jpg 966w,
-        images/cargo-truck-highway.jpg 2929w
-    "
-    sizes="(max-width: 480px) 90vw,
-           (max-width: 768px) 85vw,
-           80vw"
-    alt="Cargo truck transporting goods along a highway">
+            <!-- Responsive hero image -->
+            <picture>
+                <source
+                    media="(max-width: 480px)"
+                    srcset="images/cargo-truck-highway-480.jpg 468w"
+                    sizes="90vw">
+
+                <source
+                    media="(max-width: 1024px)"
+                    srcset="images/cargo-truck-highway-960.jpg 966w"
+                    sizes="(max-width: 768px) 85vw, 80vw">
+
+                <img
+                    src="images/cargo-truck-highway.jpg"
+                    srcset="
+                        images/cargo-truck-highway-480.jpg 468w,
+                        images/cargo-truck-highway-960.jpg 966w,
+                        images/cargo-truck-highway.jpg 2929w
+                    "
+                    sizes="(max-width: 480px) 90vw,
+                           (max-width: 768px) 85vw,
+                           80vw"
+                    alt="Cargo truck transporting goods along a highway"
+                    fetchpriority="high"
+                    decoding="async">
+            </picture>
 
             <p>
                 Welcome to Ketetji Transport & Logistics, a Johannesburg-based
@@ -69,8 +84,8 @@
         </section>
 
         <!-- Introduction to the business services -->
-        <section>
-            <h2>What We Offer</h2>
+        <section aria-labelledby="services-heading">
+            <h2 id="services-heading">What We Offer</h2>
 
             <article>
                 <h3>Local Deliveries</h3>
@@ -94,15 +109,15 @@
         </section>
 
         <!-- Call to action -->
-        <section>
-            <h2>Need a Reliable Transport Solution?</h2>
+        <section aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Need a Reliable Transport Solution?</h2>
             <p>Get in touch with us to discuss your transport requirements.</p>
             <a href="contact.html">Contact Our Team</a>
         </section>
 
         <!-- Transport and logistics photo gallery -->
-        <section class="gallery-section">
-            <h2>Our Transport and Logistics Gallery</h2>
+        <section class="gallery-section" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Our Transport and Logistics Gallery</h2>
 
             <p>
                 Explore images representing our proposed transportation,
@@ -115,25 +130,37 @@
                     src="images/cargo-truck-highway.jpg"
                     alt="Cargo truck transporting goods along a highway"
                     class="gallery-image"
-                    tabindex="0">
+                    tabindex="0"
+                    role="button"
+                    aria-haspopup="dialog"
+                    aria-label="Enlarge cargo truck highway image">
 
                 <img
                     src="images/parcel-delivery-courier.jpg"
                     alt="Courier delivering parcels to a customer"
                     class="gallery-image"
-                    tabindex="0">
+                    tabindex="0"
+                    role="button"
+                    aria-haspopup="dialog"
+                    aria-label="Enlarge parcel delivery image">
 
                 <img
                     src="images/warehouse-logistics-worker.jpg"
                     alt="Warehouse worker moving goods using a pallet jack"
                     class="gallery-image"
-                    tabindex="0">
+                    tabindex="0"
+                    role="button"
+                    aria-haspopup="dialog"
+                    aria-label="Enlarge warehouse logistics image">
 
                 <img
                     src="images/commercial-truck-fleet.jpg"
                     alt="Commercial delivery trucks parked together in a fleet"
                     class="gallery-image"
-                    tabindex="0">
+                    tabindex="0"
+                    role="button"
+                    aria-haspopup="dialog"
+                    aria-label="Enlarge commercial truck fleet image">
 
             </div>
         </section>

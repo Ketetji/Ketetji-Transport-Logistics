@@ -26,7 +26,7 @@
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="services.html">Services</a></li>
+                <li><a href="services.html" aria-current="page">Services</a></li>
                 <li><a href="inquiry.html">Make an Inquiry</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
             </ul>
@@ -35,11 +35,15 @@
 
     <!-- Main services content -->
     <main>
-        <section>
-            <h2>Our Transport and Logistics Services</h2>
 
-            <img src="images/commercial-truck-fleet.jpg"
-                 alt="Commercial delivery trucks parked together in a fleet">
+        <section aria-labelledby="services-heading">
+            <h2 id="services-heading">Our Transport and Logistics Services</h2>
+
+            <img
+                src="images/commercial-truck-fleet.jpg"
+                alt="Commercial delivery trucks parked together in a fleet"
+                loading="lazy"
+                decoding="async">
 
             <p>
                 Ketetji Transport & Logistics offers transport and delivery
@@ -49,7 +53,8 @@
         </section>
 
         <!-- Available transport and logistics services -->
-        <section>
+        <section aria-label="Transport and logistics service options">
+
             <article>
                 <h3>1. Local Deliveries</h3>
 
@@ -88,11 +93,12 @@
                     and delivered to their intended destinations.
                 </p>
             </article>
+
         </section>
 
         <!-- Steps for requesting a service -->
-        <section>
-            <h2>How to Request a Service</h2>
+        <section aria-labelledby="request-heading">
+            <h2 id="request-heading">How to Request a Service</h2>
 
             <ol>
                 <li>Review the services listed on this page.</li>
@@ -103,6 +109,7 @@
 
             <a href="inquiry.html">Make a Service Inquiry</a>
         </section>
+
     </main>
 
     <!-- Website footer -->
@@ -113,3 +120,4 @@
 
 </body>
 </html>
+

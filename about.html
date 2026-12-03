@@ -25,7 +25,7 @@
         <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
+                <li><a href="about.html" aria-current="page">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="inquiry.html">Make an Inquiry</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
@@ -35,11 +35,15 @@
 
     <!-- Main About Us content -->
     <main>
-        <section>
-            <h2>About Our Business</h2>
 
-            <img src="images/warehouse-logistics-worker.jpg"
-                 alt="Warehouse worker moving goods using a pallet jack">
+        <section aria-labelledby="about-heading">
+            <h2 id="about-heading">About Our Business</h2>
+
+            <img
+                src="images/warehouse-logistics-worker.jpg"
+                alt="Warehouse worker moving goods using a pallet jack"
+                loading="lazy"
+                decoding="async">
 
             <p>
                 Ketetji Transport & Logistics is a fictional South African
@@ -57,8 +61,8 @@
             </p>
         </section>
 
-        <section>
-            <h2>Our Mission</h2>
+        <section aria-labelledby="mission-heading">
+            <h2 id="mission-heading">Our Mission</h2>
 
             <p>
                 Our mission is to provide accessible, reliable and
@@ -67,8 +71,8 @@
             </p>
         </section>
 
-        <section>
-            <h2>Our Vision</h2>
+        <section aria-labelledby="vision-heading">
+            <h2 id="vision-heading">Our Vision</h2>
 
             <p>
                 Our vision is to become a trusted transport and logistics
@@ -77,8 +81,8 @@
             </p>
         </section>
 
-        <section>
-            <h2>Who We Serve</h2>
+        <section aria-labelledby="audience-heading">
+            <h2 id="audience-heading">Who We Serve</h2>
 
             <ul>
                 <li>Individuals who need goods or parcels transported.</li>
@@ -88,8 +92,8 @@
             </ul>
         </section>
 
-        <section>
-            <h2>Our Commitment</h2>
+        <section aria-labelledby="commitment-heading">
+            <h2 id="commitment-heading">Our Commitment</h2>
 
             <p>
                 We aim to approach every delivery and transport request
@@ -99,6 +103,7 @@
 
             <a href="services.html">View Our Services</a>
         </section>
+
     </main>
 
     <!-- Website footer -->
