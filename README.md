@@ -1,11 +1,9 @@
-
 # Ketetji Transport & Logistics
-### Website Development Project – WEDE5020
+### Website Development Portfolio of Evidence (POE) – WEDE5020
 
 **Student Name:** Ketetji Monyamane  
 **Student Number:** ST10527327  
 **Module:** WEDE5020  
-**Project Year:** 2026
 
 ---
 
@@ -13,9 +11,11 @@
 
 Ketetji Transport & Logistics is a fictional South African transport and logistics company based in Johannesburg, Gauteng. The organisation is designed to provide transportation and delivery solutions to individuals, small businesses, retailers and companies requiring logistics support.
 
-This project involves designing and developing a professional, user-friendly website that introduces the organisation, promotes its services and allows potential customers to submit enquiries.
+This project involves designing, developing and improving a professional, user-friendly website that introduces the organisation, promotes its services and allows potential customers to submit enquiries.
 
-The website is developed using HTML5, CSS3 and JavaScript, with a focus on responsive design, accessibility, usability and search engine optimisation.
+The website was developed using HTML5, CSS3 and JavaScript, with a focus on responsive design, accessibility, usability, interactive functionality and search engine optimisation (SEO).
+
+The project was completed in three stages: initial planning and website development, CSS styling and responsive design, and advanced functionality and SEO improvements.
 
 ## 2. Project Goals and Objectives
 
@@ -28,9 +28,11 @@ The project objectives are to:
 - Make it easy for customers to submit service enquiries.
 - Improve navigation and user experience across different devices.
 - Incorporate interactive features using JavaScript.
-- Apply basic search engine optimisation techniques.
-- Provide location information through embedded Google Maps.
+- Apply search engine optimisation techniques.
+- Provide location information through interactive maps.
 - Create a responsive layout suitable for desktop, tablet and mobile screens.
+- Improve website performance, accessibility and maintainability.
+- Deploy the completed website using a free hosting platform.
 
 ## 3. Target Audience
 
@@ -43,21 +45,27 @@ The website is intended for:
 
 ## 4. Website Features
 
-The website includes:
+The completed website includes:
 
 - Responsive navigation across five main pages.
 - Company information, mission and vision.
 - Descriptions of transportation and logistics services.
-- Customer enquiry and contact forms.
+- Interactive service search functionality.
+- Service category filtering.
+- Service sorting functionality.
+- Expandable service-card accordions.
+- Customer inquiry and contact forms.
 - Client-side form validation using JavaScript.
-- Embedded Google Maps showing proposed service areas in Johannesburg CBD and Sandton.
+- AJAX form submission through Formspree.
+- Interactive maps showing proposed service areas in Johannesburg CBD and Sandton.
 - An interactive image gallery with an enlarged image lightbox.
 - Search engine optimisation metadata and descriptive image alternative text.
-- Responsive CSS styling for different screen sizes.
-- Responsive homepage images using the HTML `<picture>` element, `srcset` and `sizes` attributes.
+- Responsive CSS styling for desktop, tablet and mobile screens.
+- Responsive homepage images using `srcset` and `sizes`.
 - Keyboard-accessible interactive elements and visible focus indicators.
+- Technical SEO files, including `robots.txt` and `sitemap.xml`.
 
-**Important:** The forms currently demonstrate client-side validation only. They do not transmit or store submitted information. The business, contact details and proposed service areas are fictional demonstration content.
+**Important:** Ketetji Transport & Logistics is a fictional demonstration organisation. Its business information, contact details and proposed service areas are demonstration content and do not represent verified operating business details.
 
 ## 5. Website Pages
 
@@ -65,11 +73,13 @@ The website includes:
 |---|---|---|
 | Home | index.html | Introduces the company and highlights its services and image gallery. |
 | About Us | about.html | Explains the organisation, mission, vision and target audience. |
-| Services | services.html | Describes the four transportation and logistics services. |
-| Inquiry | inquiry.html | Allows visitors to complete a demonstration service inquiry form. |
-| Contact Us | contact.html | Provides demonstration contact information, proposed service areas, maps and a contact form. |
+| Services | services.html | Describes the transportation and logistics services and provides interactive service browsing. |
+| Inquiry | inquiry.html | Allows visitors to complete a service inquiry form. |
+| Contact Us | contact.html | Provides demonstration contact information, proposed service areas, interactive maps and a contact form. |
 
 ## 6. Services Offered
+
+The website presents four main service categories:
 
 1. Local deliveries.
 2. Long-distance transportation.
@@ -78,14 +88,18 @@ The website includes:
 
 ## 7. Technologies and Development Tools
 
+The following technologies and tools were used during the development of the website:
+
 - **HTML5:** Website structure, semantic elements and content.
-- **CSS3:** Visual styling, page layouts and responsive design.
-- **JavaScript:** Client-side form validation and interactive image gallery.
-- **Google Maps:** Embedded maps for proposed service areas.
+- **CSS3:** Visual styling, page layouts, animations and responsive design.
+- **JavaScript:** Form validation, AJAX form handling, service search, filtering, sorting, accordions and image gallery interactions.
+- **Leaflet:** Interactive maps for the proposed service areas.
+- **OpenStreetMap:** Map tile data used with Leaflet.
+- **Formspree:** Form submission and email handling.
 - **Microsoft Edge Developer Tools:** Responsive layout inspection and testing.
 - **Visual Studio Code:** Code editor.
 - **Git:** Version control and tracking project changes.
-- **GitHub:** Remote source code repository.
+- **GitHub:** Remote source code repository and website hosting through GitHub Pages.
 
 ## 8. Project Folder Structure
 
@@ -119,6 +133,8 @@ Ketetji_Transport_Website/
 │   ├── tablet-view.png
 │   └── mobile-view.png
 │
+├── robots.txt
+├── sitemap.xml
 ├── README.md
 ├── CHANGELOG.md
 └── REFERENCES.md
@@ -133,15 +149,17 @@ Ketetji_Transport_Website/
 | Structure | Sitemap development and website folder organisation. |
 | Development | Creation of HTML pages and navigation. |
 | Design | CSS styling, typography and responsive layouts. |
-| Functionality | JavaScript form validation and image gallery lightbox. |
-| Integration | Google Maps and SEO metadata. |
+| Functionality | JavaScript validation, interactive gallery, search, filtering, sorting and accordions. |
+| Integration | Leaflet maps, Formspree integration and SEO metadata. |
+| Optimisation | Responsive image improvements, technical SEO and website refinements. |
 | Testing | Checking navigation, forms, images, interactions and responsive layouts. |
 | Documentation | Updating the README, CHANGELOG and REFERENCES files. |
 | Version control | Committing project changes and pushing updates to GitHub. |
+| Deployment | Publishing the completed website using GitHub Pages. |
 
 ## 10. Version Control and GitHub Repository
 
-Git and GitHub are used to manage the website's source code and track development progress.
+Git and GitHub were used to manage the website's source code and track development progress.
 
 The project is maintained in a public GitHub repository. Descriptive commit messages are used to document changes, and updated project files are pushed to the remote repository.
 
@@ -151,31 +169,57 @@ Version control supports the management of project files and provides a record o
 
 https://github.com/Ketetji/Ketetji-Transport-Logistics
 
-## 11. Future Improvements
+## 11. Website Deployment
+
+The completed website was deployed using GitHub Pages.
+
+GitHub Pages provides free static website hosting directly from the project's GitHub repository.
+
+The deployment configuration uses:
+
+- **Source:** Deploy from a branch.
+- **Branch:** main.
+- **Folder:** /(root).
+
+**Live Website:**
+
+https://ketetji.github.io/Ketetji-Transport-Logistics/
+
+The published website contains the five main pages: Home, About Us, Services, Inquiry and Contact Us.
+
+The technical SEO files are also available online:
+
+- Robots file: https://ketetji.github.io/Ketetji-Transport-Logistics/robots.txt
+- XML sitemap: https://ketetji.github.io/Ketetji-Transport-Logistics/sitemap.xml
+
+## 12. Future Improvements
 
 Potential improvements include:
 
-- Connecting enquiry forms to a secure backend service.
+- Introducing a secure backend for managing customer enquiries.
 - Adding customer enquiry tracking.
-- Introducing additional accessibility improvements.
+- Developing an administrative dashboard.
 - Expanding the image gallery.
 - Improving search engine optimisation.
 - Adding further transport service information.
-- Testing the website across additional browsers and devices.
+- Introducing additional accessibility improvements.
+- Conducting further browser compatibility and performance testing.
 
-## 12. References
+## 13. References
 
 Research sources, image credits, technical documentation and other materials used during development are documented in `REFERENCES.md`.
 
-The reference document includes relevant sources for the website content, images, HTML, CSS, responsive design and development tools.
+The reference document includes relevant sources for website content, images, HTML, CSS, JavaScript, responsive design, Leaflet, OpenStreetMap, Formspree and development tools.
 
-## 13. Part 1: Planning, Research and Initial Website Development
+---
+
+# PART 1: PLANNING, RESEARCH AND INITIAL WEBSITE DEVELOPMENT
+
+## 14. Part 1: Planning, Research and Initial Website Development
 
 Part 1 established the planning, research and initial development foundation for the Ketetji Transport & Logistics website.
 
-The following activities formed part of the initial project development:
-
-### 13.1 Project Planning and Proposal
+### 14.1 Project Planning and Proposal
 
 - Developed project proposals for fictional organisations.
 - Selected Ketetji Transport & Logistics as the organisation for the website development project.
@@ -183,7 +227,7 @@ The following activities formed part of the initial project development:
 - Identified website objectives, proposed features and technical requirements.
 - Planned development activities and project milestones.
 
-### 13.2 Content Research and Development
+### 14.2 Content Research and Development
 
 - Researched relevant information relating to the transport and logistics industry.
 - Identified the information required for each website page.
@@ -191,32 +235,36 @@ The following activities formed part of the initial project development:
 - Collected relevant images and documented their sources.
 - Prepared image credits to support responsible use of visual resources.
 
-### 13.3 Website Planning and Organisation
+### 14.3 Website Planning and Organisation
 
 - Created a visual sitemap showing the hierarchy and relationship between the five main website pages.
 - Established a structured project folder containing separate CSS, JavaScript and image directories.
 - Used descriptive filenames to make website resources easier to identify and maintain.
 
-### 13.4 Website Structure and Content
+### 14.4 Website Structure and Content
 
 - Developed five HTML pages: Home, About Us, Services, Inquiry and Contact Us.
 - Added consistent navigation links between the pages.
 - Organised page content using semantic HTML elements and appropriate headings.
 - Added relevant images with descriptive alternative text.
 
-### 13.5 Initial Functionality and Documentation
+### 14.5 Initial Functionality and Documentation
 
 - Implemented client-side validation for the inquiry and contact forms.
-- Added embedded Google Maps for the proposed Johannesburg CBD and Sandton service areas.
+- Added maps for the proposed Johannesburg CBD and Sandton service areas.
 - Introduced an interactive image gallery with a lightbox feature.
 - Prepared project documentation through the README, CHANGELOG and REFERENCES files.
 - Established a GitHub repository for the project and uploaded the website files.
 
-## 14. Part 2: CSS Styling and Responsive Design
+---
+
+# PART 2: CSS STYLING AND RESPONSIVE DESIGN
+
+## 15. Part 2: CSS Styling and Responsive Design
 
 Part 2 focused on developing the external CSS stylesheet, improving the visual presentation of the website and making the layout responsive across different screen sizes.
 
-### 14.1 External CSS Stylesheet
+### 15.1 External CSS Stylesheet
 
 An external stylesheet, `css/style.css`, was created and linked to all five HTML pages.
 
@@ -232,7 +280,7 @@ The main colours include:
 - White.
 - Light grey.
 
-### 14.2 Typography and Visual Styling
+### 15.2 Typography and Visual Styling
 
 Typography was improved using:
 
@@ -250,7 +298,7 @@ Additional visual properties include:
 - Consistent padding and margins.
 - Hover, focus and active interaction states.
 
-### 14.3 CSS Layout Structure
+### 15.3 CSS Layout Structure
 
 CSS Flexbox and CSS Grid were used to organise the website layout.
 
@@ -260,11 +308,9 @@ CSS Flexbox and CSS Grid were used to organise the website layout.
 
 The layouts adapt to smaller screens by changing the number of columns and adjusting the arrangement of content.
 
-### 14.4 Responsive Design and Breakpoints
+### 15.4 Responsive Design and Breakpoints
 
 Media queries were introduced to adjust the website for different screen sizes.
-
-The stylesheet includes the following responsive breakpoints:
 
 | Screen category | Breakpoint | Layout adjustments |
 |---|---|---|
@@ -275,7 +321,7 @@ The stylesheet includes the following responsive breakpoints:
 
 These breakpoints help ensure that website content remains readable and accessible across different screen sizes.
 
-### 14.5 Relative Units and Responsive Images
+### 15.5 Relative Units and Responsive Images
 
 Relative CSS units were used to improve flexibility across different devices.
 
@@ -288,11 +334,11 @@ Examples include:
 
 Responsive image techniques were also implemented on the homepage.
 
-The HTML `<picture>` element, `srcset` and `sizes` attributes allow the browser to select suitable image resources according to screen conditions and display requirements.
+The HTML `srcset` and `sizes` attributes allow the browser to select suitable image resources according to screen conditions and display requirements.
 
 Different resolutions of the homepage truck image were created to support responsive image loading.
 
-### 14.6 Interactive Styling and Accessibility
+### 15.6 Interactive Styling and Accessibility
 
 CSS pseudo-classes were used to improve interaction and usability.
 
@@ -302,7 +348,7 @@ CSS pseudo-classes were used to improve interaction and usability.
 
 Additional accessibility improvements include descriptive image alternative text, labelled form fields, semantic HTML and reduced-motion styling.
 
-### 14.7 Responsive Design Testing Evidence
+### 15.7 Responsive Design Testing Evidence
 
 The website was tested using Microsoft Edge Developer Tools at three different screen widths.
 
@@ -318,9 +364,7 @@ The screenshots document the website's appearance at the selected screen widths.
 
 Testing also included checking navigation interactions, form field focus styling, image gallery interaction and the lightbox close function.
 
-Further testing should be performed after final code changes to confirm that all pages continue to display and function correctly.
-
-### 14.8 Part 2 Summary
+### 15.8 Part 2 Summary
 
 The responsive design improvements provide a more consistent user experience across desktop, tablet and mobile screen sizes.
 
@@ -330,5 +374,92 @@ The updated stylesheet and responsive testing evidence are included in the proje
 
 ---
 
-**End of README**
+# PART 3: ADVANCED FUNCTIONALITY, SEO AND WEBSITE OPTIMISATION
+
+## 16. Part 3: Advanced Functionality, SEO and Website Optimisation
+
+Part 3 focused on improving the website through interactive JavaScript functionality, enhanced forms, interactive maps, search engine optimisation and technical improvements.
+
+The aim was to build on the previous stages and provide a more functional, accessible and search-engine-friendly website.
+
+### 16.1 Interactive JavaScript Functionality
+
+JavaScript was used to improve user interaction and make website features more dynamic.
+
+The implemented functionality includes:
+
+- Interactive service search.
+- Service category filtering.
+- Service sorting.
+- Expandable and collapsible service-card accordions.
+- Image gallery lightbox functionality.
+- Form validation and feedback.
+- AJAX form submission.
+
+These features improve the browsing experience by allowing visitors to interact with the website without needing to navigate away from the current page for every action.
+
+### 16.2 Interactive Maps
+
+Leaflet was integrated to provide interactive maps for the proposed service areas in Johannesburg CBD and Sandton.
+
+The maps include location markers and allow visitors to zoom and move around the map.
+
+OpenStreetMap tile data is used with Leaflet to display the map information.
+
+The maps provide a visual representation of the fictional organisation's proposed service areas.
+
+### 16.3 Form Functionality and Validation
+
+The inquiry and contact forms were improved using HTML validation and JavaScript.
+
+Validation checks help ensure that visitors provide the required information and enter information in an appropriate format.
+
+The implemented validation includes:
+
+- Required field checks.
+- Email address validation.
+- South African telephone number validation where applicable.
+- Date validation for inquiry collection dates.
+- Message length validation.
+- Clear feedback for invalid or missing information.
+
+Formspree was integrated to handle form submissions. AJAX was used to submit form information and display feedback without requiring a full page reload.
+
+The forms were tested to confirm that validation and submission handling worked as expected.
+
+### 16.4 Search Engine Optimisation (SEO)
+
+SEO improvements were introduced to help search engines understand the website's content and its intended location.
+
+The improvements include:
+
+- Unique page titles for the five main website pages.
+- Relevant meta descriptions.
+- Appropriate keyword metadata.
+- Logical heading hierarchy.
+- Descriptive image alternative text.
+- Internal links between related pages.
+- Location-related content referring to Johannesburg.
+- Responsive design for mobile users.
+- Descriptive image filenames.
+- Technical SEO files.
+
+Page titles and descriptions were updated to better represent the purpose and content of each page.
+
+### 16.5 Image Optimisation and Performance
+
+Image optimisation was considered to improve loading performance and responsive presentation.
+
+The homepage truck image uses multiple image resolutions through `srcset` and `sizes`, allowing the browser to select an appropriate resource.
+
+Additional image improvements include:
+
+- Descriptive alternative text.
+- Lazy loading for suitable below-the-fold images.
+- Asynchronous image decoding.
+- High-priority loading for the main homepage hero image.
+
+These improvements help balance image quality and loading performance.
+
+### 16.6 Technical SEO Files
 
