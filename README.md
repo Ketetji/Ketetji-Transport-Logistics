@@ -1,4 +1,6 @@
+
 # Ketetji Transport & Logistics
+
 ### Website Development Portfolio of Evidence (POE) – WEDE5020
 
 **Student Name:** Ketetji Monyamane  
@@ -463,3 +465,58 @@ These improvements help balance image quality and loading performance.
 
 ### 16.6 Technical SEO Files
 
+Technical SEO improvements include:
+
+- Created `robots.txt` to indicate that website pages may be accessed by search engine crawlers.
+- Created `sitemap.xml` containing the URLs of all five main website pages.
+- Checked the XML sitemap structure and corrected its formatting.
+- Published both technical SEO files through GitHub Pages.
+- Verified that the published robots file and sitemap are accessible.
+
+### 16.7 Testing and Verification
+
+The website was tested to check that its main features operate as expected.
+
+Testing included:
+
+- Opening and navigating between all five website pages.
+- Testing the service search, category filters and sorting controls.
+- Expanding and collapsing service information.
+- Opening and closing the image gallery lightbox.
+- Testing map zooming, panning and location markers.
+- Checking required fields and invalid information in both forms.
+- Testing form submission and the feedback displayed to visitors.
+- Checking the website at desktop, tablet and mobile screen sizes.
+- Checking the published website and technical SEO files.
+
+### 16.8 Part 3 Summary
+
+Part 3 expanded the website beyond its initial structure and responsive design by introducing interactive JavaScript features, improved form handling, interactive maps and SEO enhancements.
+
+The final improvements support usability, accessibility, responsiveness and the discoverability of the website.
+
+The completed project was published through GitHub Pages, with the source code and supporting documentation maintained in the GitHub repository.
+
+---
+
+## 17. Overall Project Conclusion
+
+The WEDE5020 Website Development project was completed in three stages.
+
+Part 1 established the project proposal, research, website structure and initial HTML development.
+
+Part 2 improved the website's visual presentation through external CSS, typography, layout techniques and responsive design.
+
+Part 3 introduced advanced functionality, form handling, interactive maps, SEO improvements and website deployment.
+
+The project demonstrates the application of HTML5, CSS3, JavaScript, responsive web design, version control and website deployment techniques.
+
+The final website provides five connected pages with interactive features and a responsive layout for desktop, tablet and mobile users.
+
+The source code, project documentation and development history are maintained in the GitHub repository.
+
+**GitHub Repository:** https://github.com/Ketetji/Ketetji-Transport-Logistics
+
+**Live Website:** https://ketetji.github.io/Ketetji-Transport-Logistics/
+
+**End of README**
