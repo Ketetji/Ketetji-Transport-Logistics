@@ -11,7 +11,7 @@
 
     <meta name="author" content="Ketetji Transport & Logistics">
 
-    <title>Make an Inquiry | Ketetji Transport & Logistics</title>
+    <title>Request a Transport Quote in Johannesburg | Ketetji</title>
 
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
@@ -19,7 +19,6 @@
 
 <body>
 
-    <!-- Website header and navigation -->
     <header>
         <h1>Ketetji Transport & Logistics</h1>
 
@@ -34,7 +33,6 @@
         </nav>
     </header>
 
-    <!-- Main inquiry content -->
     <main>
 
         <section aria-labelledby="inquiry-heading">
@@ -53,17 +51,35 @@
             </p>
         </section>
 
-        <!-- Customer inquiry form -->
         <section aria-labelledby="form-heading">
-            <h2 id="form-heading">Inquiry Form</h2>
+            <h2 id="form-heading">Service Inquiry Form</h2>
 
             <p>
-                Please complete all required fields. This is a demonstration
-                form for the website project; information entered is not
-                transmitted or stored.
+                Complete all required fields accurately. Your inquiry
+                will be submitted securely through our form-processing
+                service for follow-up.
             </p>
 
-            <form action="#" method="post" class="demo-form">
+            <form
+                id="inquiry-form"
+                action="https://formspree.io/f/xqpbzanb"
+                method="POST"
+                data-ajax-form>
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Service Inquiry - Ketetji Transport & Logistics">
+
+                <div hidden>
+                    <label for="inquiry-website">Leave this field empty</label>
+                    <input
+                        type="text"
+                        id="inquiry-website"
+                        name="_gotcha"
+                        tabindex="-1"
+                        autocomplete="off">
+                </div>
 
                 <div>
                     <label for="full-name">Full Name:</label>
@@ -73,6 +89,8 @@
                         name="full-name"
                         autocomplete="name"
                         placeholder="Enter your full name"
+                        minlength="2"
+                        maxlength="80"
                         required>
                 </div>
 
@@ -84,30 +102,44 @@
                         name="email"
                         autocomplete="email"
                         placeholder="Enter your email address"
+                        maxlength="120"
+                        title="Please enter a valid email address, for example name@example.com."
                         required>
                 </div>
 
                 <div>
-                    <label for="phone">Contact Number:</label>
+                    <label for="phone">South African Telephone Number:</label>
                     <input
                         type="tel"
                         id="phone"
                         name="phone"
                         autocomplete="tel"
-                        placeholder="Enter your contact number"
+                        placeholder="e.g. 0821234567 or +27821234567"
+                        pattern="(?:\+27|0)[1-9][0-9]{8}"
+                        minlength="10"
+                        maxlength="12"
+                        title="Enter a valid South African number, for example 0821234567 or +27821234567."
                         required>
                 </div>
 
                 <div>
-                    <label for="service">Select a Service:</label>
-
+                    <label for="service">Service Required:</label>
                     <select id="service" name="service" required>
                         <option value="">Choose a service</option>
-                        <option value="local-delivery">Local Deliveries</option>
-                        <option value="long-distance">Long-Distance Transportation</option>
-                        <option value="business-logistics">Business Logistics Support</option>
-                        <option value="parcel-delivery">Parcel Collection and Delivery</option>
+                        <option value="Local Deliveries">Local Deliveries</option>
+                        <option value="Long-Distance Transportation">Long-Distance Transportation</option>
+                        <option value="Business Logistics Support">Business Logistics Support</option>
+                        <option value="Parcel Collection and Delivery">Parcel Collection and Delivery</option>
                     </select>
+                </div>
+
+                <div>
+                    <label for="collection-date">Preferred Collection Date:</label>
+                    <input
+                        type="date"
+                        id="collection-date"
+                        name="collection-date"
+                        required>
                 </div>
 
                 <div>
@@ -117,6 +149,8 @@
                         id="collection"
                         name="collection"
                         placeholder="Enter collection location"
+                        minlength="3"
+                        maxlength="150"
                         required>
                 </div>
 
@@ -127,6 +161,8 @@
                         id="destination"
                         name="destination"
                         placeholder="Enter delivery destination"
+                        minlength="3"
+                        maxlength="150"
                         required>
                 </div>
 
@@ -136,14 +172,18 @@
                         id="message"
                         name="message"
                         rows="5"
-                        placeholder="Provide details about your transport requirements"
+                        minlength="10"
+                        maxlength="1000"
+                        placeholder="Describe the goods, delivery requirements and any other relevant details"
                         required></textarea>
                 </div>
 
                 <p
                     class="form-feedback"
+                    data-form-feedback
                     role="status"
-                    aria-live="polite"></p>
+                    aria-live="polite"
+                    aria-atomic="true"></p>
 
                 <button type="submit">Submit Inquiry</button>
 
@@ -152,11 +192,25 @@
 
     </main>
 
-    <!-- Website footer -->
     <footer>
         <p>&copy; 2026 Ketetji Transport & Logistics. All rights reserved.</p>
         <p>Johannesburg, Gauteng, South Africa</p>
     </footer>
+
+    <script>
+        // Prevent users from selecting a collection date in the past.
+        const collectionDate = document.getElementById("collection-date");
+
+        if (collectionDate) {
+            const today = new Date();
+            const localToday = new Date(
+                today.getTime() - today.getTimezoneOffset() * 60000
+            ).toISOString().split("T")[0];
+
+            collectionDate.min = localToday;
+            collectionDate.max = "9999-12-31";
+        }
+    </script>
 
 </body>
 </html>

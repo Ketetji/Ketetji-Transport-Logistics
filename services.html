@@ -11,14 +11,14 @@
 
     <meta name="author" content="Ketetji Transport & Logistics">
 
-    <title>Our Services | Ketetji Transport & Logistics</title>
+    <title>Transport and Delivery Services in Johannesburg | Ketetji</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Website header and navigation -->
     <header>
         <h1>Ketetji Transport & Logistics</h1>
 
@@ -33,11 +33,13 @@
         </nav>
     </header>
 
-    <!-- Main services content -->
     <main>
 
         <section aria-labelledby="services-heading">
-            <h2 id="services-heading">Our Transport and Logistics Services</h2>
+
+            <h2 id="services-heading">
+                Our Transport and Logistics Services
+            </h2>
 
             <img
                 src="images/commercial-truck-fleet.jpg"
@@ -46,73 +48,109 @@
                 decoding="async">
 
             <p>
-                Ketetji Transport & Logistics offers transport and delivery
-                solutions designed to support individuals, small businesses,
-                retailers and organisations.
+                Ketetji Transport & Logistics offers proposed transport
+                and delivery solutions designed to support individuals,
+                small businesses, retailers and organisations.
             </p>
+
+            <p>
+                Explore the available service options below. You can
+                search, filter and sort the listings to find a service
+                that matches your requirements.
+            </p>
+
         </section>
 
-        <!-- Available transport and logistics services -->
-        <section aria-label="Transport and logistics service options">
+        <!-- Dynamic service search and filtering -->
+        <section aria-labelledby="search-heading">
 
-            <article>
-                <h3>1. Local Deliveries</h3>
+            <h2 id="search-heading">Find a Service</h2>
 
-                <p>
-                    We provide local delivery solutions for customers who
-                    need goods transported within Johannesburg and
-                    surrounding service areas.
-                </p>
-            </article>
+            <div class="service-controls">
 
-            <article>
-                <h3>2. Long-Distance Transportation</h3>
+                <div>
+                    <label for="service-search">
+                        Search Services:
+                    </label>
 
-                <p>
-                    Our proposed long-distance transport service is designed
-                    to assist customers who need goods moved between
-                    destinations beyond their immediate area.
-                </p>
-            </article>
+                    <input
+                        type="search"
+                        id="service-search"
+                        placeholder="Search by service name or keyword"
+                        autocomplete="off">
+                </div>
 
-            <article>
-                <h3>3. Business Logistics Support</h3>
+                <div>
+                    <label for="service-filter">
+                        Filter by Category:
+                    </label>
 
-                <p>
-                    We aim to support small businesses and retailers with
-                    practical transport and delivery arrangements that
-                    assist their daily operations.
-                </p>
-            </article>
+                    <select id="service-filter">
+                        <option value="all">All Services</option>
+                        <option value="local">Local Transport</option>
+                        <option value="long-distance">Long-Distance Transport</option>
+                        <option value="business">Business Logistics</option>
+                        <option value="parcel">Parcel Delivery</option>
+                    </select>
+                </div>
 
-            <article>
-                <h3>4. Parcel Collection and Delivery</h3>
+                <div>
+                    <label for="service-sort">
+                        Sort Services:
+                    </label>
 
-                <p>
-                    Customers can enquire about having parcels collected
-                    and delivered to their intended destinations.
-                </p>
-            </article>
+                    <select id="service-sort">
+                        <option value="default">Default Order</option>
+                        <option value="ascending">Name: A to Z</option>
+                        <option value="descending">Name: Z to A</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <p
+                id="service-results-count"
+                class="form-feedback"
+                role="status"
+                aria-live="polite">
+                Loading services...
+            </p>
+
+            <!-- JavaScript dynamically inserts the service cards here -->
+            <div
+                id="services-container"
+                class="services-grid"
+                aria-label="Available transport and logistics services">
+            </div>
+
+            <p
+                id="no-services-message"
+                hidden>
+                No services match your search. Try another keyword
+                or select a different category.
+            </p>
 
         </section>
 
         <!-- Steps for requesting a service -->
         <section aria-labelledby="request-heading">
+
             <h2 id="request-heading">How to Request a Service</h2>
 
             <ol>
-                <li>Review the services listed on this page.</li>
-                <li>Visit our inquiry page.</li>
-                <li>Provide details about your transport requirements.</li>
+                <li>Explore the available services.</li>
+                <li>Search or filter to find a suitable option.</li>
+                <li>Expand a service listing to read more information.</li>
+                <li>Visit our inquiry page and provide your requirements.</li>
                 <li>Submit your inquiry for follow-up.</li>
             </ol>
 
             <a href="inquiry.html">Make a Service Inquiry</a>
+
         </section>
 
     </main>
 
-    <!-- Website footer -->
     <footer>
         <p>&copy; 2026 Ketetji Transport & Logistics. All rights reserved.</p>
         <p>Johannesburg, Gauteng, South Africa</p>
@@ -120,4 +158,3 @@
 
 </body>
 </html>
-

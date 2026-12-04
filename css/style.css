@@ -1,10 +1,10 @@
 
-/* =========================================
+/* =========================================================
    KETETJI TRANSPORT & LOGISTICS
-   Main Website Stylesheet - Part 2
-   ========================================= */
+   Main stylesheet – WEDE5020 Part 3
+   ========================================================= */
 
-/* 1. Global styles and colour palette */
+/* 1. COLOURS AND GLOBAL SETTINGS */
 :root {
     --navy: #102b46;
     --blue: #1d496b;
@@ -14,234 +14,296 @@
     --dark: #263442;
     --grey: #667788;
     --border: #cbd5df;
-    --shadow: 0 3px 12px rgba(16, 43, 70, 0.08);
+    --shadow: 0 4px 14px rgba(16, 43, 70, 0.10);
 }
 
-/* 2. CSS reset and base document settings */
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 20px;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 1rem;
-    background-color: var(--light);
+    line-height: 1.6;
     color: var(--dark);
-    line-height: 1.7;
+    background: var(--white);
 }
 
-/* 3. Typography */
-h1,
-h2,
-h3 {
-    font-weight: 700;
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
-h1 {
-    font-size: 2.5rem;
-    line-height: 1.2;
-    letter-spacing: 0.04em;
-}
-
-h2 {
-    color: var(--navy);
-    font-size: 2rem;
-    line-height: 1.3;
-    letter-spacing: 0.02em;
-    margin-bottom: 1.1rem;
-    border-left: 5px solid var(--orange);
-    padding-left: 0.75rem;
-}
-
-h3 {
+a {
     color: var(--blue);
-    font-size: 1.5rem;
-    line-height: 1.4;
-    margin-bottom: 0.6rem;
 }
 
-p {
-    font-size: 1rem;
-    line-height: 1.7;
-    margin-bottom: 0.9rem;
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
 }
 
-/* 4. Website header */
+/* 2. HEADER AND NAVIGATION */
 header {
-    background-color: var(--navy);
+    background: var(--navy);
     color: var(--white);
-    padding: 1.4rem 6%;
-    text-align: center;
+    padding: 1.2rem 5%;
 }
 
 header h1 {
-    font-size: 2rem;
-    margin-bottom: 0.9rem;
-    letter-spacing: 0.04em;
+    color: var(--white);
+    margin-bottom: 0.5rem;
 }
 
-/* 5. Navigation menu */
-nav ul {
+header p {
+    color: var(--white);
+}
+
+nav {
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-wrap: wrap;
-    list-style: none;
-    gap: 0.75rem;
-    margin: 0;
-    padding: 0;
+    gap: 0.7rem 1.4rem;
+    margin-top: 1rem;
 }
 
 nav a {
-    display: block;
     color: var(--white);
     text-decoration: none;
-    padding: 0.6rem 1rem;
-    border-radius: 5px;
     font-weight: 700;
-    letter-spacing: 0.03em;
-    transition: background-color 0.3s ease,
-                color 0.3s ease;
+    padding: 0.35rem 0;
+    transition: color 0.2s ease;
 }
 
-nav a:hover,
-nav a:focus-visible,
-nav a[aria-current="page"] {
-    background-color: var(--orange);
-    color: var(--navy);
+nav a:hover {
+    color: var(--orange);
 }
 
-/* 6. Main content layout */
+/* 3. MAIN CONTENT AND SECTIONS */
 main {
-    width: 90%;
-    max-width: 1150px;
-    margin: 2.2rem auto;
+    width: min(1100px, 90%);
+    margin: 2rem auto;
 }
 
 section {
-    background-color: var(--white);
-    margin-bottom: 1.75rem;
-    padding: 1.9rem;
-    border-radius: 10px;
-    box-shadow: var(--shadow);
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    background: var(--light);
+    border-radius: 8px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+    color: var(--navy);
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.7rem;
+}
+
+p {
+    margin-bottom: 1rem;
 }
 
 ul,
 ol {
-    margin: 0.9rem 0 0.9rem 1.6rem;
+    margin: 0 0 1rem 1.5rem;
 }
 
-li {
-    margin-bottom: 0.35rem;
-}
-
-/* 7. Responsive content images */
-main img {
-    display: block;
+main section > img {
     width: 100%;
-    max-width: 100%;
-    max-height: 420px;
+    max-height: 430px;
     object-fit: cover;
     border-radius: 8px;
-    margin: 1.1rem 0 1.5rem;
+    margin: 1rem 0;
 }
 
-main picture {
+/* 4. GENERAL LINKS AND BUTTONS */
+main a:not(nav a) {
+    font-weight: 600;
+}
+
+button,
+.button,
+main a.button {
+    display: inline-block;
+    background: var(--orange);
+    color: var(--navy);
+    border: none;
+    border-radius: 5px;
+    padding: 0.75rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover,
+.button:hover,
+main a.button:hover {
+    background: #e77c16;
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* 5. SERVICE SEARCH, FILTER AND SORT CONTROLS */
+.service-controls {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.2rem 0;
+}
+
+.service-controls label {
     display: block;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 0.4rem;
+}
+
+.service-controls input,
+.service-controls select {
     width: 100%;
 }
 
-main picture img {
-    width: 100%;
+#service-results-count {
+    font-weight: 700;
+    color: var(--blue);
+    margin: 0.8rem 0;
 }
 
-/* 8. Service content cards */
-main section:has(> article) {
+/* 6. DYNAMIC SERVICE CARDS */
+.services-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas:
-        "service-one service-two"
-        "service-three service-four";
     gap: 1.2rem;
+    margin-top: 1rem;
 }
 
-main section:has(> article) article:nth-of-type(1) {
-    grid-area: service-one;
+.service-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--orange);
+    border-radius: 8px;
+    padding: 1.3rem;
+    box-shadow: var(--shadow);
+    animation: card-appear 0.35s ease both;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-main section:has(> article) article:nth-of-type(2) {
-    grid-area: service-two;
+.service-card:hover {
+    box-shadow: 0 7px 20px rgba(16, 43, 70, 0.15);
+    transform: translateY(-2px);
 }
 
-main section:has(> article) article:nth-of-type(3) {
-    grid-area: service-three;
+.service-card:focus-within {
+    outline: 2px solid var(--orange);
+    outline-offset: 3px;
 }
 
-main section:has(> article) article:nth-of-type(4) {
-    grid-area: service-four;
+.service-accordion {
+    border: none;
 }
 
-article {
-    background-color: var(--light);
-    border-left: 4px solid var(--orange);
-    padding: 1.25rem;
-    margin: 0;
+.service-accordion summary {
+    position: relative;
+    padding: 0.2rem 2rem 0.5rem 0;
+    color: var(--navy);
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.service-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.service-accordion summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: var(--orange);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.service-accordion[open] summary::after {
+    content: "−";
+}
+
+.service-accordion p {
+    margin: 0.6rem 0 1rem;
+}
+
+.service-inquiry-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.65rem 1rem;
+    background: var(--blue);
+    color: var(--white);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+.service-inquiry-link:hover {
+    background: var(--navy);
+}
+
+#no-services-message {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: var(--white);
+    border: 1px solid var(--border);
     border-radius: 6px;
 }
 
-/* 9. Links and action buttons */
-main a {
-    color: var(--blue);
-    font-weight: 700;
-    transition: color 0.3s ease,
-                background-color 0.3s ease;
-}
-
-main a:hover {
-    color: var(--orange);
-}
-
-main a[href="services.html"],
-main a[href="inquiry.html"],
-main a[href="contact.html"] {
-    display: inline-block;
-    background-color: var(--orange);
-    color: var(--navy);
-    text-decoration: none;
-    padding: 0.7rem 1.1rem;
-    border-radius: 5px;
-    margin: 0.5rem 0.5rem 0.5rem 0;
-}
-
-main a[href="services.html"]:hover,
-main a[href="inquiry.html"]:hover,
-main a[href="contact.html"]:hover {
-    background-color: var(--navy);
-    color: var(--white);
-}
-
-/* 10. Forms */
+/* 7. FORMS */
 form {
     width: 100%;
-    max-width: 750px;
 }
 
-form div {
-    margin-bottom: 1.1rem;
+form > div {
+    margin-bottom: 1rem;
 }
 
-label {
+form label {
     display: block;
-    font-weight: 700;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.35rem;
     color: var(--navy);
+    font-weight: 700;
 }
 
 input,
@@ -251,279 +313,195 @@ textarea {
     padding: 0.75rem;
     border: 1px solid var(--border);
     border-radius: 5px;
-    font: inherit;
-    background-color: var(--white);
+    background: var(--white);
     color: var(--dark);
+    font: inherit;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-    outline: 2px solid var(--orange);
-    outline-offset: 2px;
     border-color: var(--blue);
 }
 
 textarea {
+    min-height: 130px;
     resize: vertical;
-    min-height: 120px;
 }
 
 .form-feedback {
-    color: var(--blue);
-    font-weight: 700;
     margin: 0.8rem 0;
+    padding: 0.7rem 0;
+    font-weight: 600;
+    color: var(--blue);
 }
 
-/* 11. Buttons and interaction states */
-button {
-    background-color: var(--navy);
-    color: var(--white);
-    border: none;
-    padding: 0.8rem 1.5rem;
-    border-radius: 5px;
-    font-size: 1rem;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background-color 0.3s ease,
-                color 0.3s ease,
-                transform 0.2s ease;
+form button[type="submit"] {
+    margin-top: 0.5rem;
 }
 
-button:hover {
-    background-color: var(--orange);
-    color: var(--navy);
-}
-
-button:active,
-a:active {
-    transform: scale(0.98);
-    opacity: 0.85;
-}
-
-/* 12. Keyboard accessibility */
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-.gallery-image:focus-visible {
-    outline: 3px solid var(--orange);
-    outline-offset: 3px;
-}
-
-/* 13. Google Maps responsive layout */
-.map-container {
-    width: 100%;
-    margin: 1.5rem 0;
-}
-
-.map-container iframe {
-    display: block;
+/* 8. MAP */
+.map-container,
+.service-map {
     width: 100%;
     min-height: 350px;
-    border: 0;
+    margin: 1rem 0;
+    border: 1px solid var(--border);
     border-radius: 8px;
+    overflow: hidden;
 }
 
-/* 14. Website footer */
-footer {
-    background-color: var(--navy);
-    color: var(--white);
-    text-align: center;
-    padding: 1.6rem 1rem;
-    margin-top: 2.5rem;
+.service-map {
+    height: 420px;
+    background: #e8edf1;
+    z-index: 1;
 }
 
-footer p {
-    margin-bottom: 0.3rem;
-}
-
-/* 15. Gallery section */
-.gallery-section {
-    text-align: center;
-}
-
+/* 9. IMAGE GALLERY AND LIGHTBOX */
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
-    margin-top: 1.5rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
 }
 
-.gallery-grid .gallery-image {
+.gallery-image {
     width: 100%;
-    height: 230px;
+    height: 220px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 7px;
     cursor: pointer;
-    margin: 0;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-.gallery-grid .gallery-image:hover,
-.gallery-grid .gallery-image:focus-visible {
-    transform: scale(1.03);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+.gallery-image:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
 }
 
-/* 16. Enlarged image lightbox */
 #image-lightbox {
-    width: 90%;
-    max-width: 850px;
+    width: min(900px, 92%);
+    max-width: 900px;
     max-height: 90vh;
-    overflow-y: auto;
-    padding: 1.25rem;
     margin: auto;
+    padding: 1rem;
     border: none;
-    border-radius: 12px;
-    background: var(--white);
+    border-radius: 8px;
+    background: var(--navy);
+    color: var(--white);
 }
 
 #image-lightbox::backdrop {
-    background: rgba(0, 0, 0, 0.8);
+    background: rgba(0, 0, 0, 0.85);
 }
 
-#image-lightbox #lightbox-image {
-    display: block;
-    width: 100%;
+#lightbox-image {
+    max-width: 100%;
     max-height: 75vh;
+    margin: 0 auto 1rem;
     object-fit: contain;
-    margin: 0.9rem 0;
 }
 
 #close-lightbox {
     display: block;
-    margin-left: auto;
-    padding: 0.65rem 1.1rem;
-    background: var(--orange);
-    color: var(--navy);
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+    margin: 0 auto;
 }
 
-/* 17. Tablet responsive design */
-@media screen and (max-width: 768px) {
+/* 10. FOOTER */
+footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 1.5rem 5%;
+    text-align: center;
+}
 
+footer p {
+    margin: 0.3rem 0;
+}
+
+footer a {
+    color: var(--white);
+}
+
+/* 11. ANIMATIONS */
+@keyframes card-appear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 12. TABLET RESPONSIVENESS */
+@media (max-width: 768px) {
+    main {
+        width: 94%;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .service-controls {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-image {
+        height: 190px;
+    }
+}
+
+/* 13. MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
     header {
-        padding: 1.1rem 4%;
+        padding: 1rem 4%;
     }
 
-    header h1 {
-        font-size: 1.5rem;
-    }
-
-    nav ul {
-        flex-direction: column;
-        gap: 0.3rem;
-    }
-
-    nav a {
-        padding: 0.5rem 0.9rem;
+    nav {
+        gap: 0.5rem 1rem;
     }
 
     main {
         width: 94%;
-        margin: 1.25rem auto;
-    }
-
-    section {
-        padding: 1.25rem;
-    }
-
-    h2 {
-        font-size: 1.5rem;
-    }
-
-    main img {
-        max-height: 280px;
-    }
-
-    main section:has(> article) {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "service-one"
-            "service-two"
-            "service-three"
-            "service-four";
-    }
-
-    main a[href="services.html"],
-    main a[href="inquiry.html"],
-    main a[href="contact.html"] {
-        display: block;
-        text-align: center;
-        margin: 0.6rem 0;
-    }
-
-    .map-container iframe {
-        min-height: 300px;
-    }
-}
-
-/* 18. Small tablet and mobile gallery */
-@media screen and (max-width: 600px) {
-
-    .gallery-grid {
-        grid-template-columns: 1fr;
-        gap: 0.9rem;
-    }
-
-    .gallery-grid .gallery-image {
-        height: 220px;
-    }
-}
-
-/* 19. Small mobile screens */
-@media screen and (max-width: 480px) {
-
-    body {
-        font-size: 0.95rem;
-    }
-
-    header h1 {
-        font-size: 1.25rem;
+        margin: 1rem auto;
     }
 
     section {
         padding: 1rem;
+        margin-bottom: 1.5rem;
     }
 
-    h1 {
-        font-size: 1.8rem;
+    .services-grid,
+    .service-controls,
+    .gallery-grid {
+        grid-template-columns: 1fr;
     }
 
-    h2 {
-        font-size: 1.3rem;
+    .gallery-image {
+        height: auto;
+        max-height: 280px;
     }
 
-    h3 {
-        font-size: 1.2rem;
+    .service-map {
+        height: 320px;
+        min-height: 320px;
     }
 
-    main {
-        width: 95%;
-    }
-
-    button {
+    button,
+    form button[type="submit"] {
         width: 100%;
-    }
-
-    #image-lightbox {
-        width: 95%;
-        padding: 0.75rem;
-    }
-
-    .map-container iframe {
-        min-height: 250px;
     }
 }
 
-/* 20. Reduced motion accessibility */
+/* 14. REDUCED MOTION ACCESSIBILITY */
 @media (prefers-reduced-motion: reduce) {
-
     *,
     *::before,
     *::after {
@@ -533,4 +511,3 @@ footer p {
         transition-duration: 0.01ms !important;
     }
 }
-
